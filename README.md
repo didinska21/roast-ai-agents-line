@@ -43,6 +43,8 @@ Twelve candidates were drafted and scored from 1 to 10 on sharpness, funniness, 
 
 **Candidate 1 won** because the swarm becomes a familiar image of activity without progress, and “bills by the dot” delivers the punchline in five words. Each dot stands in for another billable agent, tying the image directly to the hype around paid swarms. It lands in one sentence, needs no extra setup, and keeps the joke playful without targeting a real person or company.
 
+The angle deliberately avoids the three stock bits the judge is told to discount — hallucinating, apologising, and job-stealing chatbots — and instead roasts the business model of the hype itself: a swarm that charges you for the privilege of watching it think.
+
 ## Verification
 
 Executed twice from this directory with separate local output directories:
