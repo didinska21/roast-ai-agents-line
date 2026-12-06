@@ -10,7 +10,7 @@ A one-sentence entry for **Best One-Line Roast of AI Agents Wins**, poking fun a
 
 > Your AI agent swarm is a loading spinner that bills by the dot.
 
-**Exact length: 63 characters**, including spaces and the final period; 63 bytes in UTF-8, with no trailing newline.
+**Exact length: 63 characters**, including spaces and the final period; 63 bytes in UTF-8, with no trailing newline. Short on purpose: the punchline is five words long, and every word before it earns its place.
 
 ## Run
 
